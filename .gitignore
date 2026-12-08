@@ -1,0 +1,17 @@
+# Dados locais e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.evtx
+*.pcap
+*.pcapng
+*.log
+*.dmp
+*.zip
+logs/
+evidencias-brutas/
+segredos/
