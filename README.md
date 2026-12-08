@@ -4,7 +4,7 @@
 
 Estou desenvolvendo este laboratório para consolidar meus conhecimentos como futuro analista SOC Nível 1, aplicando na prática monitoramento de segurança, análise de logs, detecção de ameaças, triagem de alertas e investigação de incidentes.
 
-**Estado:** avaliação inicial do ambiente e implantação inicial do Sysmon concluídas. A integração com o SIEM ainda está em planejamento.
+**Estado:** telemetria Sysmon e integração com Splunk Enterprise concluídas e validadas em 08/12/2026; 5.623 eventos encontrados no índice `sysmon` nas últimas 24 horas. Próxima etapa: análise SPL.
 
 ## Ambiente
 
@@ -13,6 +13,8 @@ Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e K
 ## Ferramentas utilizadas e previstas
 
 - Sysmon: telemetria de eventos do Windows — instalado e validado.
+- Splunk Enterprise (Ubuntu): SIEM operacional; ingestão validada.
+- Splunk Universal Forwarder (Windows): coleta e encaminhamento dos eventos — operacional.
 - Wireshark: análise de tráfego de rede.
 - VirusTotal: inteligência de ameaças, respeitando limites e privacidade.
 - Wazuh: SIEM/XDR (monitoramento e detecção), sujeito à viabilidade de recursos.
@@ -24,7 +26,7 @@ Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e K
 
 1. Avaliar hardware e validar o ambiente — concluído.
 2. Configurar telemetria inicial — concluído; linha de base de volume ainda em avaliação.
-3. Avaliar a implantação de um SIEM.
+3. Implantar e validar o SIEM — concluído (Splunk Enterprise). Próximo passo: analisar eventos por Event ID.
 4. Investigar alertas e documentar evidências sanitizadas.
 5. Elaborar procedimentos de resposta e avaliar automação com aprovação humana.
 
@@ -33,6 +35,7 @@ Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e K
 - [Avaliação do ambiente](documentacao/avaliacao-ambiente.md)
 - [Arquitetura](documentacao/arquitetura.md)
 - [Configurações](configuracoes/README.md)
+- [Integração Splunk, diagnóstico e retomada](configuracoes/splunk/README.md)
 - [Implantação do Sysmon](configuracoes/sysmon/README.md)
 - [Caso 001 — Ciclo de vida de processo](investigacoes/001-ciclo-de-vida-processo.md)
 - [Investigações](investigacoes/README.md)
