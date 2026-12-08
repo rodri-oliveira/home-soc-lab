@@ -4,15 +4,15 @@
 
 Estou desenvolvendo este laboratório para consolidar meus conhecimentos como futuro analista SOC Nível 1, aplicando na prática monitoramento de segurança, análise de logs, detecção de ameaças, triagem de alertas e investigação de incidentes.
 
-**Estado:** avaliação inicial do ambiente concluída. As ferramentas de monitoramento ainda não foram implantadas ou validadas neste projeto.
+**Estado:** avaliação inicial do ambiente e implantação inicial do Sysmon concluídas. A integração com o SIEM ainda está em planejamento.
 
 ## Ambiente
 
 Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e Kali Linux configurado no WSL2. A inicialização do WSL2 foi validada, assim como a presença do systemd. A memória disponível exige implantação gradual.
 
-## Ferramentas previstas
+## Ferramentas utilizadas e previstas
 
-- Sysmon: telemetria de eventos do Windows.
+- Sysmon: telemetria de eventos do Windows — instalado e validado.
 - Wireshark: análise de tráfego de rede.
 - VirusTotal: inteligência de ameaças, respeitando limites e privacidade.
 - Wazuh: SIEM/XDR (monitoramento e detecção), sujeito à viabilidade de recursos.
@@ -23,7 +23,7 @@ Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e K
 ## Etapas
 
 1. Avaliar hardware e validar o ambiente — concluído.
-2. Configurar telemetria e estabelecer uma linha de base.
+2. Configurar telemetria inicial — concluído; linha de base de volume ainda em avaliação.
 3. Avaliar a implantação de um SIEM.
 4. Investigar alertas e documentar evidências sanitizadas.
 5. Elaborar procedimentos de resposta e avaliar automação com aprovação humana.
@@ -33,6 +33,8 @@ Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e K
 - [Avaliação do ambiente](documentacao/avaliacao-ambiente.md)
 - [Arquitetura](documentacao/arquitetura.md)
 - [Configurações](configuracoes/README.md)
+- [Implantação do Sysmon](configuracoes/sysmon/README.md)
+- [Caso 001 — Ciclo de vida de processo](investigacoes/001-ciclo-de-vida-processo.md)
 - [Investigações](investigacoes/README.md)
 - [Procedimentos de resposta](playbooks/README.md)
 
