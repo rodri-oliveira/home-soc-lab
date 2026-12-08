@@ -1,0 +1,40 @@
+# Home SOC Lab — Laboratório doméstico de segurança
+
+## Objetivo
+
+Estou desenvolvendo este laboratório para consolidar meus conhecimentos como futuro analista SOC Nível 1, aplicando na prática monitoramento de segurança, análise de logs, detecção de ameaças, triagem de alertas e investigação de incidentes.
+
+**Estado:** planejamento inicial. As ferramentas ainda não foram implantadas ou validadas neste projeto.
+
+## Ambiente
+
+Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e Kali Linux configurado no WSL2. A inicialização do WSL2 ainda será validada. A memória disponível exige implantação gradual.
+
+## Ferramentas previstas
+
+- Sysmon: telemetria de eventos do Windows.
+- Wireshark: análise de tráfego de rede.
+- VirusTotal: inteligência de ameaças, respeitando limites e privacidade.
+- Wazuh: SIEM/XDR (monitoramento e detecção), sujeito à viabilidade de recursos.
+- Shuffle: SOAR (orquestração, automação e resposta), em etapa posterior.
+- TheHive: gerenciamento de casos, em etapa posterior.
+- Kali Linux: testes controlados em ambiente autorizado e isolado.
+
+## Etapas
+
+1. Avaliar hardware e validar o ambiente.
+2. Configurar telemetria e estabelecer uma linha de base.
+3. Avaliar a implantação de um SIEM.
+4. Investigar alertas e documentar evidências sanitizadas.
+5. Elaborar procedimentos de resposta e avaliar automação com aprovação humana.
+
+## Documentação
+
+- [Arquitetura](documentacao/arquitetura.md)
+- [Configurações](configuracoes/README.md)
+- [Investigações](investigacoes/README.md)
+- [Procedimentos de resposta](playbooks/README.md)
+
+## Segurança e privacidade
+
+Este é um laboratório educacional, não um SOC de produção. Não serão publicados logs brutos, credenciais, dados pessoais ou arquivos suspeitos. Testes potencialmente perigosos serão executados somente em ambientes isolados e autorizados. Os relatórios serão escritos em primeira pessoa, em português, com termos técnicos originais e suas traduções.
