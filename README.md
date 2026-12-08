@@ -4,11 +4,11 @@
 
 Estou desenvolvendo este laboratório para consolidar meus conhecimentos como futuro analista SOC Nível 1, aplicando na prática monitoramento de segurança, análise de logs, detecção de ameaças, triagem de alertas e investigação de incidentes.
 
-**Estado:** planejamento inicial. As ferramentas ainda não foram implantadas ou validadas neste projeto.
+**Estado:** avaliação inicial do ambiente concluída. As ferramentas de monitoramento ainda não foram implantadas ou validadas neste projeto.
 
 ## Ambiente
 
-Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e Kali Linux configurado no WSL2. A inicialização do WSL2 ainda será validada. A memória disponível exige implantação gradual.
+Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e Kali Linux configurado no WSL2. A inicialização do WSL2 foi validada, assim como a presença do systemd. A memória disponível exige implantação gradual.
 
 ## Ferramentas previstas
 
@@ -22,7 +22,7 @@ Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e K
 
 ## Etapas
 
-1. Avaliar hardware e validar o ambiente.
+1. Avaliar hardware e validar o ambiente — concluído.
 2. Configurar telemetria e estabelecer uma linha de base.
 3. Avaliar a implantação de um SIEM.
 4. Investigar alertas e documentar evidências sanitizadas.
@@ -30,6 +30,7 @@ Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e K
 
 ## Documentação
 
+- [Avaliação do ambiente](documentacao/avaliacao-ambiente.md)
 - [Arquitetura](documentacao/arquitetura.md)
 - [Configurações](configuracoes/README.md)
 - [Investigações](investigacoes/README.md)
