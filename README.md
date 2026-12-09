@@ -4,7 +4,7 @@
 
 Estou desenvolvendo este laboratório para consolidar meus conhecimentos como futuro analista SOC Nível 1, aplicando na prática monitoramento de segurança, análise de logs, detecção de ameaças, triagem de alertas e investigação de incidentes.
 
-**Estado:** telemetria Sysmon e integração com Splunk Enterprise concluídas e validadas em 08/12/2026; 5.623 eventos encontrados no índice `sysmon` nas últimas 24 horas. Próxima etapa: análise SPL.
+**Estado:** integração Sysmon/Splunk validada em 08/12/2026. Em 09/12/2026, concluí a análise SPL e o primeiro ciclo de detecção, alerta, triagem e investigação (SOC-001), em simulação controlada.
 
 ## Ambiente
 
@@ -26,8 +26,8 @@ Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e K
 
 1. Avaliar hardware e validar o ambiente — concluído.
 2. Configurar telemetria inicial — concluído; linha de base de volume ainda em avaliação.
-3. Implantar e validar o SIEM — concluído (Splunk Enterprise). Próximo passo: analisar eventos por Event ID.
-4. Investigar alertas e documentar evidências sanitizadas.
+3. Implantar e validar o SIEM — concluído (Splunk Enterprise); análise inicial por Event ID realizada.
+4. Investigar alertas e documentar evidências sanitizadas — primeiro alerta SOC-001 concluído.
 5. Elaborar procedimentos de resposta e avaliar automação com aprovação humana.
 
 ## Documentação
@@ -38,6 +38,7 @@ Windows 11 Home, Intel Core i5 de 11ª geração, 8 GB de RAM, SSD de 256 GB e K
 - [Integração Splunk, diagnóstico e retomada](configuracoes/splunk/README.md)
 - [Implantação do Sysmon](configuracoes/sysmon/README.md)
 - [Caso 001 — Ciclo de vida de processo](investigacoes/001-ciclo-de-vida-processo.md)
+- [Caso 002 — SOC-001: exclusão de diretório via CMD](investigacoes/002-soc-001-exclusao-diretorio-cmd.md)
 - [Investigações](investigacoes/README.md)
 - [Procedimentos de resposta](playbooks/README.md)
 
